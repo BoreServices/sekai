@@ -1,4 +1,4 @@
-# Sekai Source code
+# Sekai Source code (https://sekaibot.top)
 Invite Bore @ https://bore.breed.rip :)
 
-MIT.
+MIT. Professionally leaked by shatter (@aquevs)
